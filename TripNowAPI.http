@@ -1,0 +1,6 @@
+@TripNowAPI_HostAddress = http://localhost:5122
+
+GET {{TripNowAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
